@@ -1,4 +1,4 @@
-<h1>I'm ookami</h1>
+<h1>hi, I'm ookami</h1>
 
 <p align="center">
   <!-- Featured -->
