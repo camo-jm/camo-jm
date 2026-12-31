@@ -44,4 +44,4 @@
 ### **About me**
 
 - I <b>LOVE</b> libre software, and POSIX compliant tools
-- I work on things until I get them: effective -> efficient -> elegant
+- I work on things until I get them: <b>effective -> efficient -> elegant</b>
