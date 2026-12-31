@@ -44,6 +44,4 @@
 ### **About me**
 
 - I <b>LOVE</b> libre software, and POSIX compliant tools
-- I work on things until I get them done how I want: <b>effective, efficient and elegant</b>
-- I learned robotics with arduino (in C) in school
-- My english level is C1-First
+- I work on things until I get them: effective -> efficient -> elegant
