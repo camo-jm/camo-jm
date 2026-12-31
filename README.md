@@ -31,13 +31,8 @@
 
 <!-- Little comment -->
 <p align="center">
-  <small>I've always been curious as a kid, and I've always loved computers (and clicky things in general), so now I'm studying computer science!</small>
+  <small>I've always been curious as a kid, and I've always loved computers (and clicky things in general), so now I'm studying computer science :p</small>
 </p>
-
----
-
-### **Currently working on**
-<p>project goes here</p>
 
 ---
 
