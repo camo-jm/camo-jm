@@ -1,5 +1,4 @@
-<h1>Welcome 🧉</h1>
-<p>My name is <b>Joaquin S Mateos</b>, I'm currently studying at the <b>UTN</b> in Argentina, <b>building</b> my portfolio, <b>refining</b> my workflow and <b>enjoying</b> what life has to offer.</p>
+<h1>I'm ookami, nice to meet ya</h1>
 
 <p align="center">
   <!-- Featured -->
